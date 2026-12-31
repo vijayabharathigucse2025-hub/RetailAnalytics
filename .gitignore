@@ -1,0 +1,16 @@
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Generated large dataset (can be recreated with: python3 generate_dataset.py)
+retail_sales.csv
+
+# Local OS / editor files
+.DS_Store
+Thumbs.db
+.vscode/
